@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.pyc
+eagle_state.json
+.env
